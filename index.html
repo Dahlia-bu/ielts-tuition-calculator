@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="vi">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6dfe2">
+  <title>DOL IELTS – Bảng kê học phí</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="DOL IELTS TEAM GÒ VẤP">
+      <span class="brand-mark">D</span>
+      <span><strong>DOL IELTS TEAM GÒ VẤP</strong><small>TUITION CALCULATOR</small></span>
+    </a>
+    <div class="topbar-right"><span class="live-dot"></span> Công cụ tính học phí nội bộ</div>
+  </header>
+
+  <main class="page">
+    <section class="intro">
+      <div>
+        <p class="eyebrow">GÒ VẤP</p>
+        <h1>Tính học phí <em>IELTS</em></h1>
+        <p class="intro-copy">Chọn khóa học, hệ thống tự tính ưu đãi và cập nhật bảng kê học phí.</p>
+      </div>
+      <div class="intro-tag"><span>IELTS</span><span>OFFLINE</span><span>ONLINE</span></div>
+    </section>
+
+    <div class="layout">
+      <section class="main-column">
+        <section class="panel">
+          <div class="section-heading"><div><span class="step">01</span><h2>Thông tin học viên</h2></div><span class="section-note">Thông tin cơ bản</span></div>
+          <div class="form-grid">
+            <label class="field span-2"><span>Họ và tên học viên</span><input id="studentName" type="text" placeholder="Nhập họ tên học viên"></label>
+            <label class="field"><span>Số điện thoại</span><input id="studentPhone" type="tel" placeholder="09xx xxx xxx"></label>
+            <label class="field"><span>Loại học viên</span><select id="studentType"><option value="new">Học viên mới</option><option value="old">Học viên cũ</option></select></label>
+            <label class="field span-2"><span>Đầu vào</span><input id="studentLevel" type="text" placeholder="Ví dụ: 5.0 Overall"></label>
+            <label class="field"><span>Ngày tư vấn</span><input id="consultDate" type="date"></label>
+            <label class="field"><span>Ưu đãi áp dụng đến</span><input id="discountExpiry" type="date"></label>
+          </div>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading"><div><span class="step">02</span><h2>Chọn khóa học</h2></div><span class="section-note">Có thể đăng ký nhiều khóa</span></div>
+          <div class="course-picker">
+            <label class="field"><span>Hình thức học</span><select id="studyMode"><option value="offline">IELTS Offline</option><option value="online">IELTS Online</option></select></label>
+            <label class="field"><span>Khóa học</span><select id="courseSelect"></select></label>
+            <button class="btn btn-primary add-button" id="addCourse" type="button"><span>＋</span> Thêm khóa học</button>
+          </div>
+          <div class="course-table-wrap">
+            <table class="course-table">
+              <thead><tr><th>Khóa học</th><th>Thời lượng</th><th>Học phí</th><th></th></tr></thead>
+              <tbody id="cartRows"><tr class="empty-row"><td colspan="4">Chưa có khóa học nào. Hãy chọn khóa học phía trên.</td></tr></tbody>
+            </table>
+          </div>
+        </section>
+
+        <section class="panel discount-panel">
+          <div class="section-heading"><div><span class="step">03</span><h2>Ưu đãi học phí</h2></div><span class="section-note">Tự động cộng dồn theo số khóa</span></div>
+          <div class="discount-rule-grid">
+            <div class="discount-rule"><span class="rule-label">IELTS Offline</span><strong>3.000.000đ <small>/ khóa</small></strong><p>Áp dụng cho học viên mới và học viên cũ</p></div>
+            <div class="discount-rule"><span class="rule-label">IELTS Online</span><strong>2.000.000đ <small>/ khóa</small></strong><p>Áp dụng cho học viên mới và học viên cũ</p></div>
+          </div>
+          <p class="policy-note">Ưu đãi được tự động tính theo từng khóa học trong danh sách đăng ký. Khi học viên đăng ký nhiều khóa, mức ưu đãi được cộng dồn.</p>
+        </section>
+      </section>
+
+      <aside class="side-column">
+        <section class="summary-card">
+          <div class="summary-top"><div><p class="eyebrow">DOL IELTS</p><h2>Bảng kê học phí</h2></div><span class="summary-icon">₫</span></div>
+          <div class="statement-title">HỌC PHÍ LỘ TRÌNH - DOL IELTS</div>
+          <table class="statement-table">
+            <tbody>
+              <tr><th>Học viên</th><td id="statementStudent">—</td></tr>
+              <tr><th>Đầu vào</th><td id="statementLevel">—</td></tr>
+              <tr><th>Lộ trình đăng ký</th><td id="statementCourses">Chưa chọn khóa học</td></tr>
+              <tr><th>Tổng thời lượng</th><td id="statementDuration">—</td></tr>
+              <tr><th>Học phí niêm yết</th><td id="statementSubtotal">0 đ</td></tr>
+              <tr><th>Ưu đãi áp dụng</th><td id="statementDiscount">0 đ</td></tr>
+              <tr class="statement-total"><th>HỌC PHÍ THỰC ĐÓNG</th><td id="statementTotal">0 đ</td></tr>
+              <tr><th>Ưu đãi áp dụng đến</th><td id="statementExpiry">—</td></tr>
+            </tbody>
+          </table>
+          <div class="statement-footnotes">
+            <p>* Học phí đã bao gồm giáo trình và tài khoản học.</p>
+            <p>* Chưa bao gồm lệ phí thi IELTS.</p>
+          </div>
+          <button class="btn btn-primary full-button" id="resetForm" type="button">Làm mới biểu mẫu</button>
+        </section>
+      </aside>
+    </div>
+    <footer>DOL IELTS TEAM GÒ VẤP <span>·</span> Bản chạy offline trên trình duyệt</footer>
+  </main>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="app.js"></script>
+</body>
+</html>
