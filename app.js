@@ -5,7 +5,7 @@ const COURSES = [
   {id:"IELTS_OFF_6",mode:"offline",name:"Aim 6.0+",weeks:9,sessions:27,hours:54,price:18500000},
   {id:"IELTS_OFF_65",mode:"offline",name:"Aim 6.5+",weeks:9,sessions:27,hours:54,price:19000000},
   {id:"IELTS_OFF_7",mode:"offline",name:"Aim 7.0+",weeks:10,sessions:30,hours:60,price:20500000},
-  {id:"IELTS_OFF_WS",mode:"offline",name:"Writing & Speaking",weeks:8,sessions:16,hours:48,price:19000000},
+  {id:"IELTS_OFF_WS",mode:"offline",name:"Writing & Speaking",weeks:9,sessions:16,hours:48,price:19000000},
   {id:"IELTS_OFF_INT0",mode:"offline",name:"Intensive 0",weeks:8,sessions:40,hours:120,price:26500000},
   {id:"IELTS_OFF_INT1",mode:"offline",name:"Intensive 1",weeks:8,sessions:40,hours:120,price:28500000},
   {id:"IELTS_OFF_INT2",mode:"offline",name:"Intensive 2",weeks:8,sessions:40,hours:120,price:30500000},
@@ -15,7 +15,7 @@ const COURSES = [
   {id:"IELTS_ONL_6",mode:"online",name:"Aim 6.0+",weeks:9,sessions:27,hours:54,price:14250000},
   {id:"IELTS_ONL_65",mode:"online",name:"Aim 6.5+",weeks:9,sessions:27,hours:54,price:14250000},
   {id:"IELTS_ONL_7",mode:"online",name:"Aim 7.0+",weeks:10,sessions:30,hours:60,price:15250000},
-  {id:"IELTS_ONL_WS",mode:"online",name:"Writing & Speaking",weeks:8,sessions:16,hours:48,price:14250000},
+  {id:"IELTS_ONL_WS",mode:"online",name:"Writing & Speaking",weeks:9,sessions:16,hours:48,price:14250000},
   {id:"IELTS_ONL_INT0",mode:"online",name:"Intensive 0",weeks:8,sessions:40,hours:120,price:20750000},
   {id:"IELTS_ONL_INT1",mode:"online",name:"Intensive 1",weeks:8,sessions:40,hours:120,price:22250000},
   {id:"IELTS_ONL_INT2",mode:"online",name:"Intensive 2",weeks:8,sessions:40,hours:120,price:23750000}
